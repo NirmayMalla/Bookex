@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "951569332154",
+    "project_id": "bookex-b5423",
+    "storage_bucket": "bookex-b5423.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951569332154:android:46f0d67fd315af738a0f83",
+        "android_client_info": {
+          "package_name": "com.example.bookex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "951569332154-er2m66i7l621id4c3r69turnhcbfukgq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmkS-MPUQrP-2CFqxeDomQjYtZZdK6Q5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "951569332154-er2m66i7l621id4c3r69turnhcbfukgq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
